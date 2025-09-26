@@ -27,17 +27,12 @@ export const About: React.FC = () => {
                     <div className="col-12 lg:col-8 lg:col-offset-2">
                         <Card>
                             <p className="line-height-3 text-lg text-700 m-0">
-                                ¡Hola! Soy un desarrollador backend con una profunda pasión por crear soluciones
-                                tecnológicas eficientes y limpias. Mi viaje en la programación comenzó con
-                                [menciona cómo empezaste, ej: la curiosidad de cómo funcionaba la web], y desde
-                                entonces, me he especializado en el ecosistema de JavaScript, trabajando
-                                principalmente con NodeJS y TypeScript para construir APIs robustas.
+                                Desarrollador Backend especializado en la creación de APIs de alto rendimiento con el ecosistema de NodeJS y TypeScript.
+                                Mi especialidad es diseñar y construir la lógica del servidor, desde la arquitectura de microservicios hasta la optimización de consultas en bases de datos como PostgreSQL y MongoDB. Me enfoco en escribir código limpio, escalable y seguro, implementando soluciones de autenticación robustas con JWT y Docker para la contenerización.
                             </p>
                             <Divider layout="horizontal" align="center" className="my-5" />
                             <p className="line-height-3 text-lg text-700 m-0">
-                                Creo firmemente en el código bien estructurado, las buenas prácticas y la
-                                colaboración. Disfruto enfrentando desafíos técnicos complejos y estoy siempre
-                                en busca de aprender nuevas tecnologías para mejorar mis habilidades.
+                                Actualmente estoy profundizando en arquitecturas orientadas a eventos y busco unirme a un equipo donde pueda enfrentar desafíos complejos y contribuir a productos de gran impacto.
                             </p>
                         </Card>
                     </div>
