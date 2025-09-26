@@ -1,0 +1,45 @@
+import React from 'react';
+import { Button } from 'primereact/button';
+
+export const Hero: React.FC = () => {
+    return (
+        // Contenedor principal con padding vertical (py-8) y horizontal (px-4)
+        <section className="surface-section px-4 py-8 md:px-6 lg:px-8">
+            <div className="grid">
+                {/* Columna de Texto (ocupa 7 de 12 columnas en desktop) */}
+                <div className="col-12 md:col-7 flex flex-column justify-content-center text-center md:text-left">
+                    <h1 className="text-6xl font-bold text-900 mb-3">Matias Nahuel Vallejos</h1>
+                    <p className="text-3xl text-primary font-bold mb-4">Backend Developer</p>
+                    <p className="mt-0 mb-5 text-700 line-height-3 text-xl">
+                        Especializado en la construcción de APIs RESTful robustas y escalables.
+                        Apasionado por la arquitectura de software y las bases de datos.
+                    </p>
+
+                    <div className="flex align-items-center justify-content-center md:justify-content-start gap-3">
+                        <Button
+                            label="Contactarme"
+                            icon="pi pi-envelope"
+                            className="p-button-primary p-button-lg"
+                        />
+                        <Button
+                            label="Mi GitHub"
+                            icon="pi pi-github"
+                            className="p-button-secondary p-button-lg"
+                            onClick={ () => window.open('https://github.com/rulo1997', '_blank') }
+                        />
+                    </div>
+                </div>
+
+                {/* Columna de Imagen (ocupa 5 de 12 columnas en desktop, se oculta en móvil) */}
+                <div className="col-12 md:col-5 hidden md:flex align-items-center justify-content-center">
+                    {/* Puedes reemplazar esto con una foto tuya o una ilustración */}
+                    <img 
+                        src="https://www.primefaces.org/cdn/primereact/images/landing/devices.png" 
+                        alt="Hero" 
+                        className="w-full" 
+                    />
+                </div>
+            </div>
+        </section>
+    );
+};
