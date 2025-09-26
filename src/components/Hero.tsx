@@ -3,6 +3,9 @@ import React from 'react';
 import { Button } from 'primereact/button';
 import { Fade } from 'react-awesome-reveal';
 
+import foto from '../assets/foto_perfil.jpg';
+import { Avatar } from 'primereact/avatar';
+
 export const Hero: React.FC = () => {
     return (
         // Contenedor principal con padding vertical (py-8) y horizontal (px-4)
@@ -33,14 +36,23 @@ export const Hero: React.FC = () => {
                         </div>
                     </div>
 
-                    {/* Columna de Imagen (ocupa 5 de 12 columnas en desktop, se oculta en móvil) */}
                     <div className="col-12 md:col-5 hidden md:flex align-items-center justify-content-center">
-                        {/* Puedes reemplazar esto con una foto tuya o una ilustración */}
-                        <img 
-                            src="https://www.primefaces.org/cdn/primereact/images/landing/devices.png" 
-                            alt="Hero" 
-                            className="w-full" 
-                        />
+                        <Avatar
+                            image={ foto }
+                            className="p-overlay-badge"
+                            size="xlarge"
+                            shape="circle"
+                            pt={{
+                                image: {
+                                    style: {
+                                        objectFit: 'cover',
+                                        objectPosition: '0px -90px'
+                                    }
+                                }
+                            }}
+                            style={{ width: '300px', height: '300px', border: '4px solid var(--primary-color)' }}
+                        >
+                        </Avatar>
                     </div>
                 </div>
             </Fade>

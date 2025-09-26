@@ -17,22 +17,9 @@ interface Project {
 const myProjects: Project[] = [
     {
         title: 'API REST para E-commerce',
-        description: 'Backend completo para una tienda online, con gestión de productos, usuarios, carritos de compra y procesamiento de pagos. El foco principal fue la seguridad y la escalabilidad.',
-        technologies: ['NodeJS', 'Express', 'TypeScript', 'MongoDB', 'JWT', 'Stripe'],
-        githubUrl: 'https://github.com/tu-usuario/proyecto-ecommerce',
-        liveUrl: 'https://tu-demo.com',
-    },
-    {
-        title: 'Sistema de Reservas en Tiempo Real',
-        description: 'API que utiliza WebSockets para gestionar reservas de citas en tiempo real, asegurando que no haya conflictos de horarios. Optimizada para baja latencia.',
-        technologies: ['NodeJS', 'NestJS', 'WebSocket', 'PostgreSQL', 'Docker'],
-        githubUrl: 'https://github.com/tu-usuario/proyecto-reservas',
-    },
-    {
-        title: 'Microservicio de Autenticación',
-        description: 'Servicio centralizado para manejar el registro e inicio de sesión de usuarios (OAuth 2.0). Diseñado para ser reutilizado por múltiples aplicaciones cliente.',
-        technologies: ['Go', 'Gin', 'JWT', 'Redis', 'gRPC'],
-        githubUrl: 'https://github.com/tu-usuario/auth-microservice',
+        description: 'Backend completo para una tienda online, con gestión de productos, usuarios y carritos de compra. El foco principal fue la seguridad y la escalabilidad.',
+        technologies: ['NodeJS', 'Express', 'TypeScript', 'MySQL', 'JWT', 'Docker'],
+        githubUrl: 'https://github.com/rulo1997/app-compras',
     },
 ];
 
