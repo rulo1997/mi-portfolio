@@ -26,6 +26,7 @@ export const Hero: React.FC = () => {
                                 label="Contactarme"
                                 icon="pi pi-envelope"
                                 className="p-button-primary p-button-lg"
+                                onClick={ () => window.location.href = 'mailto:vallejosmatias732@gmail.com' }
                             />
                             <Button
                                 label="Mi GitHub"
