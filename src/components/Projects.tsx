@@ -3,6 +3,7 @@ import React from 'react';
 import { Card } from 'primereact/card';
 import { Button } from 'primereact/button';
 import { Chip } from 'primereact/chip';
+import { Fade } from 'react-awesome-reveal';
 
 interface Project {
     title: string;
@@ -65,32 +66,34 @@ export const Projects: React.FC = () => {
                 <p className="text-600 text-xl">Una selección de mi trabajo como backend.</p>
             </div>
 
-            <div className="grid">
-                {
-                    myProjects.map( ( project , index ) => (
-                        <div key={ index } className="col-12 md:col-6 lg:col-4 mb-4">
-                            <Card
-                                title={project.title}
-                                footer={ () => projectFooter( project ) }
-                                className="h-full flex flex-column"
-                            >
-                                <div className="flex flex-column justify-content-between h-full">
-                                    <p className="text-700 m-0 line-height-3 mb-4">{ project.description }</p>
-                                    <div>
-                                    <div className="flex flex-wrap gap-2">
-                                        {
-                                            project.technologies.map( tech => (
-                                                <Chip key={ tech } label={ tech } className="bg-primary-100 text-primary-800 font-bold" />
-                                            ))
-                                        }
+            <Fade direction="up" cascade damping={ 0.1 } triggerOnce delay={ 200 }>
+                <div className="grid">
+                    {
+                        myProjects.map( ( project , index ) => (
+                            <div key={ index } className="col-12 md:col-6 lg:col-4 mb-4">
+                                <Card
+                                    title={project.title}
+                                    footer={ () => projectFooter( project ) }
+                                    className="h-full flex flex-column"
+                                >
+                                    <div className="flex flex-column justify-content-between h-full">
+                                        <p className="text-700 m-0 line-height-3 mb-4">{ project.description }</p>
+                                        <div>
+                                        <div className="flex flex-wrap gap-2">
+                                            {
+                                                project.technologies.map( tech => (
+                                                    <Chip key={ tech } label={ tech } className="bg-primary-100 text-primary-800 font-bold" />
+                                                ))
+                                            }
+                                        </div>
+                                        </div>
                                     </div>
-                                    </div>
-                                </div>
-                            </Card>
-                        </div>
-                    ))
-                }
-            </div>
+                                </Card>
+                            </div>
+                        ))
+                    }
+                </div>
+            </Fade>
         </section>
     );
 };
