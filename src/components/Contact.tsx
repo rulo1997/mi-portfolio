@@ -14,7 +14,7 @@ export const Contact: React.FC = () => {
     };
 
     return (
-        <section className="surface-ground px-4 py-8 md:px-6 lg:px-8">
+        <section className="surface-ground px-4 py-8 md:px-6 lg:px-8" id="contact">
             <div className="text-center mb-5">
                 <h2 className="text-900 text-4xl font-bold mb-3">Contacto</h2>
                 <p className="text-600 text-xl">¿Interesado en colaborar? ¡Hablemos!</p>
