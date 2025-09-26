@@ -28,7 +28,7 @@ export const About: React.FC = () => {
                         <Card>
                             <p className="line-height-3 text-lg text-700 m-0">
                                 Desarrollador Backend especializado en la creación de APIs de alto rendimiento con el ecosistema de NodeJS y TypeScript.
-                                Mi especialidad es diseñar y construir la lógica del servidor, desde la arquitectura de microservicios hasta la optimización de consultas en bases de datos como PostgreSQL y MongoDB. Me enfoco en escribir código limpio, escalable y seguro, implementando soluciones de autenticación robustas con JWT y Docker para la contenerización.
+                                Mi especialidad es diseñar y construir la lógica del servidor, desde la arquitectura de microservicios hasta la optimización de consultas en bases de datos relacionales ( PostgreSQL , SQL SERVER y MySQL ). Me enfoco en escribir código limpio, escalable y seguro, implementando soluciones de autenticación robustas con JWT y Docker para la contenerización.
                             </p>
                             <Divider layout="horizontal" align="center" className="my-5" />
                             <p className="line-height-3 text-lg text-700 m-0">
