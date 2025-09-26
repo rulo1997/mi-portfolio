@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client'
 import App from './App.tsx'
 
 // Theme
-import "primereact/resources/themes/lara-light-indigo/theme.css";
+import "primereact/resources/themes/lara-dark-indigo/theme.css";
 // Core CSS
 import "primereact/resources/primereact.min.css";
 // Icons
