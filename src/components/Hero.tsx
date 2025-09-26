@@ -4,7 +4,7 @@ import { Button } from 'primereact/button';
 export const Hero: React.FC = () => {
     return (
         // Contenedor principal con padding vertical (py-8) y horizontal (px-4)
-        <section className="surface-section px-4 py-8 md:px-6 lg:px-8">
+        <section className="surface-section px-4 py-8 md:px-6 lg:px-8" id="hero">
             <div className="grid">
                 {/* Columna de Texto (ocupa 7 de 12 columnas en desktop) */}
                 <div className="col-12 md:col-7 flex flex-column justify-content-center text-center md:text-left">

@@ -59,7 +59,7 @@ export const Projects: React.FC = () => {
     );
 
     return (
-        <section className="surface-section px-4 py-8 md:px-6 lg:px-8">
+        <section className="surface-section px-4 py-8 md:px-6 lg:px-8" id="projects">
             <div className="text-center mb-5">
                 <h2 className="text-900 text-4xl font-bold mb-3">Mis Proyectos</h2>
                 <p className="text-600 text-xl">Una selección de mi trabajo como backend.</p>

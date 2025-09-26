@@ -1,0 +1,5 @@
+html {
+    scroll-behavior: smooth;
+    /* Este padding evita que la navbar fija tape los títulos al hacer scroll */
+    scroll-padding-top: 4rem; /* Debe coincidir con la altura de la navbar (h-4rem) */
+}

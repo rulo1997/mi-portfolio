@@ -2,6 +2,8 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import App from './App.tsx'
 
+import './index.css';
+import 'normalize.css';
 // Theme
 import "primereact/resources/themes/lara-light-indigo/theme.css";
 // Core CSS

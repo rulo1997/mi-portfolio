@@ -14,7 +14,7 @@ export const About: React.FC = () => {
 
     return (
         // Contenedor con un fondo sutil y padding
-        <section className="surface-ground px-4 py-8 md:px-6 lg:px-8">
+        <section className="surface-ground px-4 py-8 md:px-6 lg:px-8" id="about">
             <div className="text-center mb-5">
                 <h2 className="text-900 text-4xl font-bold mb-3">Sobre Mí</h2>
                 <p className="text-600 text-xl">Un poco sobre mi background y mis motivaciones.</p>
