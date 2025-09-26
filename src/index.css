@@ -1,5 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@400;700&family=Roboto:wght@400;500&display=swap');
+
 html {
     scroll-behavior: smooth;
     /* Este padding evita que la navbar fija tape los títulos al hacer scroll */
     scroll-padding-top: 4rem; /* Debe coincidir con la altura de la navbar (h-4rem) */
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--surface-ground); /* Asegura que el fondo del body coincida con el tema */
+    color: var(--text-color); /* Asegura que el texto principal use el color del tema */
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Roboto Slab', serif;
+    font-weight: 700; /* Usamos la versión más gruesa para los títulos */
 }
